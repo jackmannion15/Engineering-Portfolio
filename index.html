@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Jack Mannion — Mechanical Engineering Portfolio</title>
-<meta name="description" content="Mechanical engineering portfolio of Jack Mannion — CAD design, product development, and Baja SAE suspension work.">
+<meta name="description" content="Mechanical engineering portfolio of Jack Mannion — client product design, a stair-climbing robot, CAD and FEA product development, and Baja SAE suspension work.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -48,7 +48,7 @@
       </div>
       <div class="tb-field">
         <span class="tb-label">Sheets</span>
-        <span class="tb-value">01&#8211;04</span>
+        <span class="tb-value">01&#8211;06</span>
       </div>
     </div>
   </div>
@@ -62,10 +62,98 @@
 <!-- ============ PROJECT SHEETS ============ -->
 <main class="sheets">
 
-  <!-- SHEET 01 — UNIGRIP -->
+  <!-- SHEET 01 — LINCOLN ELEMENTARY -->
+  <section class="sheet" id="lincoln">
+    <div class="sheet-header">
+      <div class="sheet-num">Sheet 01 / 06</div>
+      <h2 class="sheet-title">Lockdown Door-Prop Mechanism</h2>
+      <div class="sheet-meta">
+        <span>National Organization for Business and Engineering &#8212; Client: Lincoln Elementary School (Chicago Public Schools)</span>
+        <span class="meta-date">May 2026 &#8211; Present</span>
+      </div>
+    </div>
+
+    <div class="sheet-images">
+      <img src="lincoln-1.jpg" alt="CAD render of the door-prop mechanism with the pull-ring plunger holding the arm in place">
+      <img src="lincoln-2.jpg" alt="Side view of the door-prop mechanism showing the pivoting arm and rubber foot">
+      <img src="lincoln-3.jpg" alt="Exploded view of the door-prop mechanism: bent housing, pivot pin, pull-ring plunger, washers, rubber pad, and screws">
+    </div>
+
+    <div class="sheet-data">
+      <div class="data-col">
+        <span class="data-label">What</span>
+        <ul>
+          <li>Door-prop arm that holds a classroom door open during the day and folds away so the door can close during a lockdown</li>
+          <li>Real client project for Lincoln Elementary School in Chicago</li>
+        </ul>
+      </div>
+      <div class="data-col">
+        <span class="data-label">How</span>
+        <ul>
+          <li>Led a 7-person student engineering team as Project Manager</li>
+          <li>Ran discovery meetings with the principal to define safety requirements and scope, and kept the team on a 12-week timeline</li>
+          <li>Evaluated three design approaches, then built a wood prototype: a plunger holds the arm extended, and pulling it makes the arm collapse and fold in</li>
+        </ul>
+      </div>
+      <div class="data-col">
+        <span class="data-label">Results</span>
+        <ul>
+          <li>Delivered a complete manufacturing documentation package (design files and build instructions) to the school</li>
+          <li>The school ordered 40 units</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHEET 02 — TERRATREK -->
+  <section class="sheet" id="terratrek">
+    <div class="sheet-header">
+      <div class="sheet-num">Sheet 02 / 06</div>
+      <h2 class="sheet-title">TerraTrek &#8212; Stair-Climbing Legged Robot</h2>
+      <div class="sheet-meta">
+        <span>ME 370 Mechanical Design I &#8212; 4-person team</span>
+        <span class="meta-date">Aug 2026 &#8211; Dec 2026</span>
+      </div>
+    </div>
+
+    <div class="sheet-images">
+      <img src="terratrek-1.jpg" alt="TerraTrek prototype climbing a step during the stair climb and seed drop test">
+      <img src="terratrek-2.jpg" alt="Fusion 360 CAD assembly of TerraTrek showing the frame plates, four-bar crank-rocker legs, and motor">
+      <img src="terratrek-3.jpg" alt="Front view of the built robot showing the gear train, battery pack, and leg linkages">
+    </div>
+
+    <div class="sheet-data">
+      <div class="data-col">
+        <span class="data-label">What</span>
+        <ul>
+          <li>8-legged robot that climbs stairs, driven by a single motor</li>
+          <li>Each leg is a four-bar crank-rocker, phased on a shared crank so 4 feet stay on the ground at all times for stability</li>
+          <li>Includes a Geneva-drive seed dispenser (designed by a teammate) that drops one seed cycle per step for farmland use</li>
+        </ul>
+      </div>
+      <div class="data-col">
+        <span class="data-label">How</span>
+        <ul>
+          <li>Led linkage synthesis in linkage software and the leg CAD in Fusion 360</li>
+          <li>Drove the crank with a motor through a 10:1 gear reduction and set pin-joint tolerances for the linkages</li>
+          <li>Built from 3D-printed and laser-cut parts with M3/M4 fasteners and heat-set inserts; measured parts with calipers to handle 3D-print variability and troubleshot gear slipping</li>
+        </ul>
+      </div>
+      <div class="data-col">
+        <span class="data-label">Results</span>
+        <ul>
+          <li>Robot successfully walks up stairs</li>
+          <li>77 mm stride and 48 mm step clearance per crank revolution</li>
+          <li>About 24 mm/s walking speed using only about 4% of the motor's stall torque</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHEET 03 — UNIGRIP -->
   <section class="sheet" id="unigrip">
     <div class="sheet-header">
-      <div class="sheet-num">Sheet 01 / 04</div>
+      <div class="sheet-num">Sheet 03 / 06</div>
       <h2 class="sheet-title">UniGrip</h2>
       <div class="sheet-meta">
         <span>National Organization for Business and Engineering</span>
@@ -91,26 +179,28 @@
         <span class="data-label">How</span>
         <ul>
           <li>Modeled in Fusion 360 using custom mechanical locking mechanisms for push/pull exercises</li>
-          <li>Performed FEA tests in Fusion360 to project weight limits up to 500 lbs</li>
+          <li>Selected aluminum and evaluated vendor and manufacturing constraints</li>
+          <li>Ran static stress simulation and FEA in Fusion 360 at a 500 lb load</li>
         </ul>
       </div>
       <div class="data-col">
         <span class="data-label">Results</span>
         <ul>
-          <li>Determined theoretical load capacity through hand calculations and software modeling</li>
+          <li>FEA showed a 2x safety factor at a 500 lb load, confirmed with hand calculations</li>
+          <li>Produced manufacturing-ready engineering drawings</li>
           <li>Pitched technical feasibility, load data, and scalability at the Cozad New Venture Challenge</li>
         </ul>
       </div>
     </div>
   </section>
 
-  <!-- SHEET 02 — BAJA SAE -->
+  <!-- SHEET 04 — BAJA SAE -->
   <section class="sheet" id="baja">
     <div class="sheet-header">
-      <div class="sheet-num">Sheet 02 / 04</div>
+      <div class="sheet-num">Sheet 04 / 06</div>
       <h2 class="sheet-title">Suspension Ride Height Modification</h2>
       <div class="sheet-meta">
-        <span>Offroad Illini Baja SAE</span>
+        <span>Offroad Illini Baja SAE &#8212; 6-person suspension team</span>
         <span class="meta-date">Aug 2025 &#8211; May 2026</span>
       </div>
     </div>
@@ -126,12 +216,14 @@
         <span class="data-label">What</span>
         <ul>
           <li>Lowered vehicle ride height to improve dynamic chassis stability for off-road racing</li>
+          <li>Replaced a proposed electrically switched shock mount with a simpler manual design that had fewer failure points</li>
         </ul>
       </div>
       <div class="data-col">
         <span class="data-label">How</span>
         <ul>
-          <li>Designed and integrated custom shock mounting tabs into the suspension geometry</li>
+          <li>Researched competition rules, then designed custom shock mounting tabs in CAD and machined two</li>
+          <li>Added a second mount position so the team can choose between 2 ride heights</li>
           <li>Configured tab positions to enable quick field adjustments for specific event needs</li>
         </ul>
       </div>
@@ -140,15 +232,16 @@
         <ul>
           <li>Achieved a 5-inch adjustable ride height reduction</li>
           <li>Measured 0.2 second decrease in acceleration event</li>
+          <li>Design is still in use by the team today</li>
         </ul>
       </div>
     </div>
   </section>
 
-  <!-- SHEET 03 — PAINTER'S PARADISE -->
+  <!-- SHEET 05 — PAINTER'S PARADISE -->
   <section class="sheet" id="painters-paradise">
     <div class="sheet-header">
-      <div class="sheet-num">Sheet 03 / 04</div>
+      <div class="sheet-num">Sheet 05 / 06</div>
       <h2 class="sheet-title">The Painter's Paradise</h2>
       <div class="sheet-meta">
         <span>ME 270 Class Project</span>
@@ -187,10 +280,10 @@
     </div>
   </section>
 
-  <!-- SHEET 04 — GEMGLOW -->
+  <!-- SHEET 06 — GEMGLOW -->
   <section class="sheet" id="gemglow">
     <div class="sheet-header">
-      <div class="sheet-num">Sheet 04 / 04</div>
+      <div class="sheet-num">Sheet 06 / 06</div>
       <h2 class="sheet-title">GemGlow</h2>
       <div class="sheet-meta">
         <span>ME 170 Class Project</span>
